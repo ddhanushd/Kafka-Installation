@@ -1,5 +1,6 @@
 kafka-installation
 Command uses
+
 Move into Kafka container
 docker exec -it <kafka_conatiner_id> /bin/sh
 
